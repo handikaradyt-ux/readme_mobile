@@ -3,7 +3,7 @@
 
 💻Saat ini saya sedang belajar pemrograman mobile:
 
-| No  | Minggu ke  | Praktikum ke  | Topik  | Modul | Repository |
+| No  | Minggu ke  | Praktikum ke  | Topik  | Repository |
 | ------------ | ------------ | ------------ | ------------ | ------------ | 
 |  1 | 01  | 01  | Pengenalan Mobile Programming dan Setup Lingkungan  | [Repository](https://github.com/handikaradyt-ux/MOBILE_PRAKTIKUM/tree/main/MODUL_1/pertemuan_1 "Repository") |
 |  2 | 01  | 01  | Widget Row dan Column | [Repository](https://github.com/handikaradyt-ux/MOBILE_PRAKTIKUM/tree/main/MODUL_2/row_and_column "Repository")|
